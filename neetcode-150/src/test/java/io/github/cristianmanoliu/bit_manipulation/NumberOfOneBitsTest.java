@@ -6,7 +6,6 @@ import java.util.Random;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-// JUnit 5 tests for NumberOfOneBits
 class NumberOfOneBitsTest {
 
   private final NumberOfOneBits sol = new NumberOfOneBits();

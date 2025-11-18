@@ -869,6 +869,16 @@ fresh neighbors and enqueue them. If any fresh remains after BFS, return -1; oth
 **Time:** O(R·C) — each cell visited at most once
 **Space:** O(R·C) — queue in the worst case
 
+### (Medium) Pacific Atlantic Water Flow
+
+#### Key takeaway
+
+Run two reverse flood-fills: one from Pacific edges and one from Atlantic edges, moving only to neighbors with height ≥ current. The cells reachable by both
+traversals are the answer.
+
+**Time:** O(R·C) — each cell visited at most twice
+**Space:** O(R·C) — visited arrays (and recursion stack)
+
 ## Advanced Graphs
 
 TODO

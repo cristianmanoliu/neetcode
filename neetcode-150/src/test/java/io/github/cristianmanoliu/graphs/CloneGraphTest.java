@@ -14,7 +14,6 @@ import java.util.Map;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-// JUnit 5 tests for CloneGraph
 class CloneGraphTest {
 
   // Helper: structural sanity check.

@@ -6,7 +6,6 @@ import java.util.Arrays;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-// JUnit 5 tests for KClosestPointsToOrigin
 class KClosestPointsToOriginTest {
 
   private final KClosestPointsToOrigin sol = new KClosestPointsToOrigin();
