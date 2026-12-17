@@ -1,6 +1,23 @@
-# NeetCode-150
+# NeetCode 150
 
-[NeetCode-150](https://neetcode.io/practice?tab=neetcode150)
+Java 25 solutions, JUnit 5 tests, and study notes for [NeetCode 150](https://neetcode.io/practice?tab=neetcode150).
+
+**Purpose:** Practice NeetCode 150 interview problems with tested Java solutions, Big-O takeaways, and a pattern recognition cheat sheet.
+
+## Quick Start
+
+1. Ensure Java 25 and Maven are installed.
+2. Run all tests: `mvn test`
+3. Browse solutions in `neetcode-150/src/main/java/` (84 files) and tests in `neetcode-150/src/test/java/` (80 files).
+
+## What's Inside
+
+- **Big-O Notation & Conventions** — complexity order, notation rules, and examples.
+- **NeetCode 150 Problem Takeaways** — per-problem key idea, time, and space complexity by topic.
+- **Patterns Recognition Cheat Sheet** — quick signals for choosing the right algorithm pattern.
+
+<details>
+<summary>Big-O Notation &amp; Conventions</summary>
 
 > Note: Big-O notation describes asymptotic growth. It is commonly used to denote an upper bound (often the worst-case) unless an average or best case is
 > explicitly stated.
@@ -102,6 +119,11 @@ O(n!) - Factorial Space
 - Space Complexity: O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(2^n) < O(n!)
 
 Usually O(1) and O(log n) are considered very efficient.
+
+</details>
+
+<details>
+<summary>NeetCode 150 Problem Takeaways (by topic)</summary>
 
 ## Arrays & Hashing
 
@@ -932,10 +954,10 @@ Use the DP recurrence bits[i] = bits[i >> 1] + (i & 1): drop the least-significa
 **Time:** O(n) — one O(1) step per i
 **Space:** O(n) — the output array
 
+</details>
 
----
-
-# Patterns Recognition Cheat Sheet
+<details>
+<summary>Patterns Recognition Cheat Sheet</summary>
 
 ## Arrays & Hashing
 
@@ -1060,3 +1082,5 @@ Use the DP recurrence bits[i] = bits[i >> 1] + (i & 1): drop the least-significa
 - XOR tricks for finding unique elements.
 - AND/OR for masks.
 - Remember: `n & (n - 1)` clears the lowest set bit—useful for counting bits.
+
+</details>
